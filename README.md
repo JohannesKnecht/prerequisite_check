@@ -48,6 +48,14 @@ Check the transitive prerequisites as well as direct prerequisites. If A require
 
 Structural graph checks can detect missing identifiers, circular dependencies and invalid ordering. They cannot establish that an explanation contains all the semantic knowledge required; the material itself still needs review.
 
+### 6. Check retention and fluency before introducing a new concept
+
+Separate a structural prerequisite check (the necessary knowledge has been taught) from an individual readiness check (the learner can reliably retrieve and use it). A prerequisite must be sufficiently consolidated in long-term memory to be available with little effort when solving the new task. The goal is to minimize the working-memory demand of the foundations so that the learner can concentrate on the novel material.
+
+Use spaced retrieval and, for procedures, spaced independent practice. Look for accurate, unaided recall after meaningful delays and sufficiently fluent use of the required skill in context. A completed lesson, a single correct answer or a recently rehearsed response does not by itself establish durable mastery. Do not equate short response time alone with understanding or prescribe a universal threshold.
+
+If a required foundation is weak, return it to practice and reassess readiness before opening the dependent lesson. This check is specific to the prerequisite demands of the new objective; it does not require the learner to finish all reviews in unrelated subjects.
+
 ## Record the check
 
 For each gap, record the affected lesson or card, the step that requires additional knowledge, the missing concept or skill, the proposed repair and the result of rechecking. A simple check can use the following shape:
@@ -63,6 +71,7 @@ Mark an item as ready only when the necessary knowledge is established at the po
 - Does every technical term, symbol and operation have an established meaning?
 - Can the learner complete each independent task without needing a later lesson?
 - Is a required skill demonstrated before independent practice?
+- Can the learner retrieve and apply the foundations fluently after a delay, not just immediately after instruction?
 - Are dependencies necessary, reachable and acyclic?
 - Are references shared across courses instead of duplicated?
 - Has each repair been checked in the final material?
